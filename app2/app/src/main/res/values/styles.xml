@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="GalleryTitle">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/brand_primary</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingBottom">@dimen/section_spacing</item>
+    </style>
+
+    <!-- The photo frame: a white card the image is centred inside. -->
+    <style name="GalleryPhoto">
+        <item name="android:background">@color/frame_background</item>
+        <item name="android:padding">@dimen/frame_padding</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:adjustViewBounds">true</item>
+    </style>
+
+    <style name="GalleryCaption">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/caption_text</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingTop">@dimen/section_spacing</item>
+    </style>
+
+    <style name="GalleryCounter">
+        <item name="android:textSize">@dimen/text_counter</item>
+        <item name="android:textColor">@color/counter_text</item>
+        <item name="android:paddingTop">@dimen/button_spacing</item>
+    </style>
+
+    <!-- Shared by both navigation buttons so forward and backward look identical. -->
+    <style name="GalleryNavButton" parent="Widget.Material3.Button">
+        <item name="android:layout_margin">@dimen/button_spacing</item>
+        <item name="backgroundTint">@color/nav_button_background</item>
+        <item name="android:textColor">@color/nav_button_text</item>
+    </style>
+</resources>

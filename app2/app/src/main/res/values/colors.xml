@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="brand_primary">#FF2E6B4F</color>
+    <color name="brand_primary_dark">#FF1E4A36</color>
+    <color name="brand_secondary">#FF6B8F71</color>
+
+    <color name="screen_background">#FFF4F6F4</color>
+    <color name="frame_background">#FFFFFFFF</color>
+    <color name="caption_text">#FF263238</color>
+    <color name="counter_text">#FF5F6B70</color>
+    <color name="brand_disabled">#FFB9CCBF</color>
+    <color name="text_disabled">#FFF0F4F1</color>
+</resources>

@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">BasicCalc</string>
+
+    <string name="title_calculator">Basic Calculator</string>
+    <string name="display_hint">Enter Values</string>
+
+    <!-- Keypad labels, laid out as in Figure 1 of the brief. -->
+    <string name="key_0">0</string>
+    <string name="key_1">1</string>
+    <string name="key_2">2</string>
+    <string name="key_3">3</string>
+    <string name="key_4">4</string>
+    <string name="key_5">5</string>
+    <string name="key_6">6</string>
+    <string name="key_7">7</string>
+    <string name="key_8">8</string>
+    <string name="key_9">9</string>
+    <string name="key_add">+</string>
+    <string name="key_subtract">-</string>
+    <string name="key_multiply">*</string>
+    <string name="key_divide">/</string>
+    <string name="key_equals">=</string>
+    <string name="key_clear">C</string>
+
+    <!-- Spoken descriptions, so the symbol keys are usable with a screen reader. -->
+    <string name="action_add">Add</string>
+    <string name="action_subtract">Subtract</string>
+    <string name="action_multiply">Multiply</string>
+    <string name="action_divide">Divide</string>
+    <string name="action_equals">Equals</string>
+    <string name="action_clear">Clear</string>
+
+    <string name="error_empty_input">Enter a number first.</string>
+    <string name="error_incomplete">Enter a complete calculation.</string>
+    <string name="error_divide_by_zero">Cannot divide by zero.</string>
+</resources>

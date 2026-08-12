@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="CalcTitle">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/brand_primary</item>
+        <item name="android:paddingBottom">@dimen/section_spacing</item>
+    </style>
+
+    <!-- The single display field from Figure 1. -->
+    <style name="CalcDisplay">
+        <item name="android:background">@color/card_background</item>
+        <item name="android:padding">@dimen/screen_padding</item>
+        <item name="android:textSize">@dimen/text_display</item>
+        <item name="android:textColor">@color/display_text</item>
+        <item name="android:gravity">end|center_vertical</item>
+        <item name="android:minHeight">80dp</item>
+        <item name="android:maxLines">2</item>
+    </style>
+
+    <!-- One base style for every key, so the keypad stays on a single grid. -->
+    <style name="CalcKey" parent="Widget.Material3.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">@dimen/key_spacing</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <!-- Material's default pill radius turns a full-height key into an oval;
+             a fixed radius keeps the square keys of Figure 1. -->
+        <item name="cornerRadius">@dimen/key_corner_radius</item>
+        <item name="android:textSize">@dimen/text_key</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="CalcDigitKey" parent="CalcKey">
+        <item name="backgroundTint">@color/key_background</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="CalcOperatorKey" parent="CalcKey">
+        <item name="backgroundTint">@color/brand_primary</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="CalcEqualsKey" parent="CalcKey">
+        <item name="backgroundTint">@color/brand_secondary</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="CalcClearKey" parent="CalcKey">
+        <item name="backgroundTint">@color/error_text</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+</resources>

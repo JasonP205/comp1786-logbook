@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="brand_primary">#FF4E79A7</color>
+    <color name="brand_primary_dark">#FF33526F</color>
+    <color name="brand_secondary">#FF6B8F9E</color>
+
+    <color name="screen_background">#FFF2F5F8</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="label_text">#FF37474F</color>
+    <color name="detail_text">#FF5F6B70</color>
+    <color name="avatar_border">#FFCBD5DC</color>
+    <color name="avatar_selected_fill">#224E79A7</color>
+</resources>

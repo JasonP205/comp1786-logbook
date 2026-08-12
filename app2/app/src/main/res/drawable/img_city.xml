@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gallery image 4: city skyline at dusk. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="400"
+    android:viewportHeight="300">
+    <path android:fillColor="#FF3E4C7A" android:pathData="M0,0h400v300h-400z" />
+    <path android:fillColor="#FFF3B562" android:pathData="M330,60m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0" />
+    <path android:fillColor="#FF25305A" android:pathData="M20,300v-140h60v140zM100,300v-200h70v200zM190,300v-110h55v110zM265,300v-170h60v170zM345,300v-90h45v90z" />
+    <path android:fillColor="#FFFFD98A" android:pathData="M34,180h14v16h-14zM56,180h14v16h-14zM34,212h14v16h-14zM56,212h14v16h-14zM116,124h16v18h-16zM142,124h16v18h-16zM116,160h16v18h-16zM142,160h16v18h-16zM116,196h16v18h-16zM142,196h16v18h-16zM204,210h14v16h-14zM226,210h14v16h-14zM280,150h16v18h-16zM304,150h16v18h-16zM280,186h16v18h-16zM304,186h16v18h-16zM356,230h12v16h-12z" />
+    <path android:fillColor="#FF1A2246" android:pathData="M0,300h400v-16h-400z" />
+</vector>

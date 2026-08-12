@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ContactTitle">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/brand_primary</item>
+        <item name="android:paddingBottom">@dimen/section_spacing</item>
+    </style>
+
+    <style name="ContactLabel">
+        <item name="android:textSize">@dimen/text_label</item>
+        <item name="android:textColor">@color/label_text</item>
+        <item name="android:paddingTop">@dimen/section_spacing</item>
+    </style>
+
+    <!-- Shared by the three form fields so they line up and look the same. -->
+    <style name="ContactInput">
+        <item name="android:background">@color/card_background</item>
+        <item name="android:padding">@dimen/section_spacing</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="SelectedAvatar">
+        <item name="android:background">@color/card_background</item>
+        <item name="android:padding">@dimen/button_spacing</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+
+    <style name="ContactPrimaryButton" parent="Widget.Material3.Button">
+        <item name="android:layout_marginTop">@dimen/section_spacing</item>
+        <item name="backgroundTint">@color/brand_primary</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="ContactSecondaryButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_marginTop">@dimen/button_spacing</item>
+    </style>
+
+    <style name="ContactRowName">
+        <item name="android:textSize">@dimen/text_name</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="ContactRowDetail">
+        <item name="android:textSize">@dimen/text_detail</item>
+        <item name="android:textColor">@color/detail_text</item>
+    </style>
+
+    <style name="ContactCount">
+        <item name="android:textSize">@dimen/text_label</item>
+        <item name="android:textColor">@color/detail_text</item>
+    </style>
+
+    <style name="ContactEmpty">
+        <item name="android:textSize">@dimen/text_label</item>
+        <item name="android:textColor">@color/detail_text</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingTop">@dimen/screen_padding</item>
+    </style>
+</resources>

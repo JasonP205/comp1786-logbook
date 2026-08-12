@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">BasicGallery</string>
+
+    <string name="title_gallery">Basic Gallery</string>
+    <string name="action_previous">◀ Previous</string>
+    <string name="action_next">Next ▶</string>
+    <string name="counter_format">Image %1$d of %2$d</string>
+
+    <string name="caption_mountains">Mountain range at sunrise</string>
+    <string name="caption_beach">Beach at midday</string>
+    <string name="caption_forest">Pine forest</string>
+    <string name="caption_city">City skyline at dusk</string>
+    <string name="caption_desert">Desert dunes</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="section_spacing">16dp</dimen>
+    <dimen name="button_spacing">4dp</dimen>
+    <dimen name="avatar_frame_padding">6dp</dimen>
+    <dimen name="selected_avatar_size">88dp</dimen>
+    <dimen name="picker_avatar_size">56dp</dimen>
+    <dimen name="list_avatar_size">56dp</dimen>
+    <!-- Leaves room under the last contact row for the New contact button. -->
+    <dimen name="list_bottom_padding">88dp</dimen>
+    <dimen name="text_title">24sp</dimen>
+    <dimen name="text_name">18sp</dimen>
+    <dimen name="text_label">14sp</dimen>
+    <dimen name="text_detail">14sp</dimen>
+</resources>

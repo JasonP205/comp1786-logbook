@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="section_spacing">16dp</dimen>
+    <dimen name="button_spacing">4dp</dimen>
+    <dimen name="frame_padding">8dp</dimen>
+    <dimen name="text_title">24sp</dimen>
+    <dimen name="text_caption">18sp</dimen>
+    <dimen name="text_counter">14sp</dimen>
+</resources>

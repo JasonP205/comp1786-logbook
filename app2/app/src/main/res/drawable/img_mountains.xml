@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gallery image 1: mountain range at sunrise. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="400"
+    android:viewportHeight="300">
+    <path android:fillColor="#FF8FC7E8" android:pathData="M0,0h400v300h-400z" />
+    <path android:fillColor="#FFFFD166" android:pathData="M310,70m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0" />
+    <path android:fillColor="#FF4A7C59" android:pathData="M0,300L120,120L240,300z" />
+    <path android:fillColor="#FFF2F6F8" android:pathData="M120,120L168,192L72,192z" />
+    <path android:fillColor="#FF3A6349" android:pathData="M170,300L280,150L390,300z" />
+    <path android:fillColor="#FFF2F6F8" android:pathData="M280,150L318,207L242,207z" />
+    <path android:fillColor="#FF2F5140" android:pathData="M0,300h400v-40q-100,-30 -200,0t-200,10z" />
+</vector>

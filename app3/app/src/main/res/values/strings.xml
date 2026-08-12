@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">BasicContact</string>
+
+    <string name="title_new_contact">New Contact</string>
+    <string name="title_contacts">Contacts</string>
+
+    <string name="label_choose_avatar">Choose a profile picture</string>
+    <string name="label_selected_avatar">Selected profile picture</string>
+    <string name="label_contact_avatar">Contact profile picture</string>
+    <string name="avatar_option_format">Profile picture %1$d</string>
+
+    <string name="label_name">Name</string>
+    <string name="label_dob">Date of birth</string>
+    <string name="label_email">E-mail</string>
+    <string name="hint_name">Full name</string>
+    <string name="hint_dob">Tap to pick a date</string>
+    <string name="hint_email">name@example.com</string>
+
+    <string name="action_save">Save details</string>
+    <string name="action_view_contacts">View details</string>
+    <string name="action_new_contact">New contact</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+
+    <string name="message_saved">Contact saved</string>
+    <string name="message_no_contacts">No contacts saved yet. Go back and add one.</string>
+
+    <string name="dialog_delete_title">Delete contact</string>
+    <string name="dialog_delete_message">Remove %1$s from the database?</string>
+
+    <string name="error_empty_name">Please enter a name.</string>
+    <string name="error_empty_dob">Please pick a date of birth.</string>
+    <string name="error_empty_email">Please enter an e-mail address.</string>
+    <string name="error_invalid_email">That e-mail address is not valid.</string>
+    <string name="error_save_failed">Could not save the contact.</string>
+
+    <plurals name="contact_count">
+        <item quantity="one">%1$d contact saved</item>
+        <item quantity="other">%1$d contacts saved</item>
+    </plurals>
+</resources>

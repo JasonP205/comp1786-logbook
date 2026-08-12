@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Frame around the currently chosen avatar. A visible border, not colour alone,
+     so the selection still reads when the logbook is printed in black and white. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="12dp" />
+    <stroke
+        android:width="3dp"
+        android:color="@color/brand_primary" />
+    <solid android:color="@color/avatar_selected_fill" />
+</shape>

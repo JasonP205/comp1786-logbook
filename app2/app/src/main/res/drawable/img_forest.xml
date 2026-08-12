@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gallery image 3: pine forest. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="400"
+    android:viewportHeight="300">
+    <path android:fillColor="#FFCDE8D6" android:pathData="M0,0h400v300h-400z" />
+    <path android:fillColor="#FF6B8F71" android:pathData="M0,230h400v70h-400z" />
+    <path android:fillColor="#FF8C6239" android:pathData="M92,240h16v-40h-16zM212,240h16v-40h-16zM312,240h16v-40h-16z" />
+    <path android:fillColor="#FF2E6B4F" android:pathData="M100,60L150,210L50,210z" />
+    <path android:fillColor="#FF3D8760" android:pathData="M100,110L140,200L60,200z" />
+    <path android:fillColor="#FF2E6B4F" android:pathData="M220,90L262,215L178,215z" />
+    <path android:fillColor="#FF3D8760" android:pathData="M220,135L254,207L186,207z" />
+    <path android:fillColor="#FF2E6B4F" android:pathData="M320,70L368,212L272,212z" />
+    <path android:fillColor="#FF3D8760" android:pathData="M320,120L358,204L282,204z" />
+</vector>

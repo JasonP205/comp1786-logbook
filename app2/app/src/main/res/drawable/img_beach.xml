@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gallery image 2: beach at midday. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="400"
+    android:viewportHeight="300">
+    <path android:fillColor="#FF9FD8F0" android:pathData="M0,0h400v300h-400z" />
+    <path android:fillColor="#FFFFE08A" android:pathData="M70,60m-34,0a34,34 0,1 1,68 0a34,34 0,1 1,-68 0" />
+    <path android:fillColor="#FF1F7A99" android:pathData="M0,150h400v90h-400z" />
+    <path android:fillColor="#FF2E9BBD" android:pathData="M0,190q50,-16 100,0t100,0t100,0t100,0v50h-400z" />
+    <path android:fillColor="#FFEFD9A6" android:pathData="M0,240h400v60h-400z" />
+    <path android:fillColor="#FF7A5C3C" android:pathData="M300,240h10v-90h-10z" />
+    <path android:fillColor="#FF3E8E5A" android:pathData="M305,150q-45,-10 -60,20q35,-14 60,-4zM305,150q45,-10 60,20q-35,-14 -60,-4zM305,150q-14,-40 10,-56q6,32 -4,56z" />
+</vector>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gallery image 5: desert dunes. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="400"
+    android:viewportHeight="300">
+    <path android:fillColor="#FFF6C99A" android:pathData="M0,0h400v300h-400z" />
+    <path android:fillColor="#FFE8653C" android:pathData="M120,90m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+    <path android:fillColor="#FFD9A16A" android:pathData="M0,300v-110q90,-50 190,-10t210,-20v140z" />
+    <path android:fillColor="#FFC48952" android:pathData="M0,300v-60q110,-40 200,0t200,-20v80z" />
+    <path android:fillColor="#FF3F7D4F" android:pathData="M296,270h18v-90h-18zM296,220h-24v-30h12v18h12zM314,236h24v-40h-12v28h-12z" />
+</vector>

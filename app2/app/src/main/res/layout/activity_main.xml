@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The outer frame carries fitsSystemWindows so the system can set its padding for
+     the status bar. The inner layout keeps the screen padding, which would otherwise
+     be overwritten by those insets. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_background"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <TextView
+            style="@style/GalleryTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/title_gallery" />
+
+        <ImageView
+            android:id="@+id/image_photo"
+            style="@style/GalleryPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/text_caption"
+            style="@style/GalleryCaption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/text_counter"
+            style="@style/GalleryCounter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/section_spacing"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/button_previous"
+                style="@style/GalleryNavButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/action_previous" />
+
+            <Button
+                android:id="@+id/button_next"
+                style="@style/GalleryNavButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/action_next" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
